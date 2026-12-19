@@ -1,6 +1,6 @@
 ---
 name: sigmaos-procps-ng-maintenance
-description: Maintain SigmaOS-procps-ng (system): Procps-ng
+description: "Maintain SigmaOS-procps-ng (system): Procps-ng"
 ---
 
 # SigmaOS-procps-ng Maintenance & Parity Skill
