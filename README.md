@@ -1,6 +1,6 @@
 # SigmaOS-procps-ng
 
-- **Description:** Procps-ng
+- **Description:** SigmaOS-procps-ng — System Utilities component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~554 non-empty LOC
 - **Tests:** `tests/` present
