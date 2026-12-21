@@ -7,7 +7,7 @@ description = "procps-ng — procps output parsers (ps, free, uptime, w, pidof/p
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-procps-ng"]
 depends_on = []
 
 [maturity]
