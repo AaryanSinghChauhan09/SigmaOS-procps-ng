@@ -3,7 +3,7 @@ name = "SigmaOS-procps-ng"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Procps-ng"
+description = "SigmaOS-procps-ng — System Utilities component for SigmaOS."
 upstream = []
 
 [contract]
