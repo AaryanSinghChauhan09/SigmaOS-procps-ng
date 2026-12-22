@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Procps-ng
+- **Description:** procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-procps-ng` · Version `0.1.0` · Kind `system_utilities` · Category `System Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
