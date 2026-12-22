@@ -4,7 +4,7 @@ Procps-ng
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-procps-ng`
 - **Maturity:** Implemented
 - **Language:** rust
 
