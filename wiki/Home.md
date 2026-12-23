@@ -4,7 +4,7 @@ Procps-ng
 
 ## Overview
 
-`SigmaOS-procps-ng` — procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep). It follows the fleet-wide
+`SigmaOS-procps-ng` — Procps output parsers (ps, free, uptime, w, pidof/pgrep). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

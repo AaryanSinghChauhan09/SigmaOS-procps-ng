@@ -3,7 +3,7 @@ name = "SigmaOS-procps-ng"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep)"
+description = "Procps output parsers (ps, free, uptime, w, pidof/pgrep)"
 
 [lib]
 name = "procps_ng"

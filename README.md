@@ -1,6 +1,6 @@
 # SigmaOS-procps-ng
 
-- **Description:** procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep)
+- **Description:** Procps output parsers (ps, free, uptime, w, pidof/pgrep)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~554 non-empty LOC
 - **Tests:** `tests/` present
